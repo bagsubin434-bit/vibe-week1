@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>박수빈 자기소개</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', 'Malgun Gothic', sans-serif;
+    background: linear-gradient(135deg, #ffe3ec 0%, #e0f7ff 50%, #fff6d9 100%);
+    padding: 40px 20px;
+  }
+
+  .card {
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 32px;
+    box-shadow: 0 20px 45px rgba(200, 170, 210, 0.35);
+    padding: 48px 40px;
+    max-width: 420px;
+    width: 100%;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    border: 2px solid #ffffffaa;
+  }
+
+  .card::before {
+    content: "";
+    position: absolute;
+    top: -60px;
+    right: -60px;
+    width: 160px;
+    height: 160px;
+    background: #ffd6e8;
+    border-radius: 50%;
+    opacity: 0.6;
+  }
+
+  .card::after {
+    content: "";
+    position: absolute;
+    bottom: -70px;
+    left: -70px;
+    width: 180px;
+    height: 180px;
+    background: #cdeeff;
+    border-radius: 50%;
+    opacity: 0.6;
+  }
+
+  .avatar {
+    width: 110px;
+    height: 110px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #ffc1d9, #c2e9fb);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 48px;
+    box-shadow: 0 8px 20px rgba(255, 182, 210, 0.5);
+    position: relative;
+    z-index: 1;
+  }
+
+  h1 {
+    font-size: 26px;
+    color: #8a5b7a;
+    margin-bottom: 4px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .age {
+    display: inline-block;
+    background: #fff0f5;
+    color: #d98cb3;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 4px 14px;
+    border-radius: 20px;
+    margin-bottom: 24px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .section-title {
+    font-size: 14px;
+    color: #a68bbf;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .hobbies {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .hobby {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #fdf7ff;
+    border-radius: 16px;
+    padding: 12px 18px;
+    text-align: left;
+    font-size: 15px;
+    color: #6b5b73;
+    font-weight: 500;
+    box-shadow: 0 4px 10px rgba(200, 180, 220, 0.15);
+    transition: transform 0.2s ease;
+  }
+
+  .hobby:hover {
+    transform: translateY(-3px);
+  }
+
+  .hobby .emoji {
+    font-size: 22px;
+  }
+
+  .hobby:nth-child(1) { background: #fff0f3; }
+  .hobby:nth-child(2) { background: #eef8ff; }
+  .hobby:nth-child(3) { background: #fff9e8; }
+
+  .footer {
+    margin-top: 28px;
+    font-size: 13px;
+    color: #c3a8c9;
+    position: relative;
+    z-index: 1;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="avatar">🌸</div>
+    <h1>박수빈</h1>
+    <span class="age">24세</span>
+
+    <div class="section-title">Hobbies</div>
+    <div class="hobbies">
+      <div class="hobby"><span class="emoji">🏋️‍♀️</span> 운동하기</div>
+      <div class="hobby"><span class="emoji">🐶</span> 강아지 산책</div>
+      <div class="hobby"><span class="emoji">✈️</span> 여행</div>
+    </div>
+
+    <div class="footer">✨ 반가워요! 함께 이야기 나눠요 ✨</div>
+  </div>
+</body>
+</html>
